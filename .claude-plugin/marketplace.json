@@ -1,0 +1,15 @@
+{
+  "name": "job-search-skill",
+  "description": "A job-search skill and application-tracker agent for Claude Code and other Agent Skills hosts.",
+  "owner": {
+    "name": "Karthikeyan",
+    "url": "https://github.com/karthik1210100"
+  },
+  "plugins": [
+    {
+      "name": "job-search",
+      "source": "./",
+      "description": "ATS-friendly resumes, job discovery and fit scoring, evidence-backed tailoring, application drafting and tracking, interview and networking prep."
+    }
+  ]
+}

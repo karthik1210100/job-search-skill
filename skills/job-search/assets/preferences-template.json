@@ -1,0 +1,17 @@
+{
+  "target_roles": ["Senior Backend Engineer", "Backend Engineer II"],
+  "seniority": "senior",
+  "locations": ["Pune", "Bengaluru", "Remote (India)"],
+  "work_model": ["remote", "hybrid"],
+  "time_zone": "Asia/Kolkata",
+  "work_authorization": ["India"],
+  "needs_sponsorship": false,
+  "salary_floor": {"amount": null, "currency": "INR", "period": "year"},
+  "industries_preferred": [],
+  "industries_avoid": [],
+  "company_size": ["startup", "scale-up", "enterprise"],
+  "dealbreakers": ["fully on-site outside my city", "unpaid trial work"],
+  "weights": {"requirements": 0.55, "role_match": 0.15, "level": 0.10, "compensation": 0.10, "location": 0.05, "growth": 0.05, "company": 0.0},
+  "follow_up_days": 7,
+  "notes": "Anything else that decides yes or no for you."
+}

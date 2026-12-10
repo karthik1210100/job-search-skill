@@ -1,0 +1,16 @@
+{
+  "name": "job-search",
+  "version": "1.0.0",
+  "description": "Job search copilot: ATS-friendly resumes, job discovery and fit scoring, evidence-backed tailoring, application drafting, an application-tracker agent, and interview and networking prep. Standard-library Python scripts, no accounts.",
+  "author": {
+    "name": "Karthikeyan",
+    "url": "https://github.com/karthik1210100"
+  },
+  "homepage": "https://github.com/karthik1210100/job-search-skill",
+  "repository": "https://github.com/karthik1210100/job-search-skill",
+  "license": "MIT",
+  "keywords": ["job-search", "resume", "ats", "cover-letter", "interview", "career", "agent-skills", "application-tracker"],
+  "experimental": {
+    "evals": "skills/job-search/evals"
+  }
+}

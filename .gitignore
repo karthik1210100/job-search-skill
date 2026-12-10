@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# personal job-search data must never land in this repo
+/job-search/
+/tracker.json
+/tracker.json.bak
+*.lock
+skills/job-search/evals/results/

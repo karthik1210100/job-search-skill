@@ -1,0 +1,16 @@
+{
+  "about": "Companies whose public job boards discover.py scans. ats is greenhouse, lever, ashby or smartrecruiters; board is the company's id in the board URL (boards.greenhouse.io/<board>, jobs.lever.co/<board>, jobs.ashbyhq.com/<board>, jobs.smartrecruiters.com/<board>).",
+  "companies": [
+    {"name": "Example Greenhouse Co", "ats": "greenhouse", "board": "example"},
+    {"name": "Example Lever Co", "ats": "lever", "board": "example"},
+    {"name": "Example Ashby Co", "ats": "ashby", "board": "example"}
+  ],
+  "filters": {
+    "title_include": ["backend", "software engineer", "platform"],
+    "title_exclude": ["intern", "principal", "manager", "staff"],
+    "locations": ["india", "pune", "bengaluru", "remote"],
+    "remote_only": false,
+    "posted_within_days": 30,
+    "description_must_mention": []
+  }
+}

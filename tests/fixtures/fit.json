@@ -1,0 +1,13 @@
+{
+  "job": {"company": "Northwind Labs", "role": "Senior Backend Engineer", "id": "northwind-labs-senior-backend-engineer"},
+  "requirements": [
+    {"requirement": "5+ years backend development", "importance": "must", "status": "partial", "evidence": "resume.md: Jul 2022 - Present, about 4.4 years"},
+    {"requirement": "Python and PostgreSQL", "importance": "must", "status": "met", "evidence": "resume.md Skills; Shipwise API in Django"},
+    {"requirement": "Operating services on Kubernetes", "importance": "must", "status": "missing", "evidence": ""},
+    {"requirement": "Event streaming (Kafka or similar)", "importance": "must", "status": "unknown", "evidence": ""},
+    {"requirement": "Go", "importance": "nice", "status": "missing", "evidence": ""},
+    {"requirement": "Logistics domain", "importance": "nice", "status": "met", "evidence": "Shipwise Logistics, 2024 - Present"}
+  ],
+  "dimensions": {"role_match": {"score": 4}, "level": {"score": 3}, "compensation": {"score": null}, "location": {"score": 5}, "growth": {"score": 4}},
+  "constraints": [{"name": "work authorization (India)", "status": "meets", "hard": true}, {"name": "hybrid 3 days in Pune", "status": "meets", "hard": true}]
+}

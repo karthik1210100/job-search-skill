@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "created": "2026-11-15",
+  "applications": [
+    {"id": "northwind-labs-senior-backend-engineer", "company": "Northwind Labs", "role": "Senior Backend Engineer",
+     "url": "https://jobs.lever.co/northwind-example/1b2c3d4e-0000-4000-8000-000000000001", "source": "lever",
+     "location": "Pune (hybrid)", "salary": "", "status": "applied", "fit": {"score": 72, "tier": "B"},
+     "created": "2026-11-28", "updated": "2026-12-01", "applied_on": "2026-12-01",
+     "next_action": "Follow up if there is no reply", "next_action_due": "2026-12-08", "contacts": [],
+     "folder": "applications/northwind-labs-senior-backend-engineer", "notes": "",
+     "events": [{"date": "2026-11-28", "type": "status", "from": null, "to": "discovered", "note": ""},
+                {"date": "2026-12-01", "type": "status", "from": "discovered", "to": "applied", "note": "applied on Lever"}]},
+    {"id": "kestrel-analytics-backend-engineer", "company": "Kestrel Analytics", "role": "Backend Engineer",
+     "url": "https://boards.greenhouse.io/kestrel-example/jobs/1001", "source": "greenhouse", "location": "Remote (India)",
+     "salary": "", "status": "applied", "fit": {"score": 81, "tier": "A"}, "created": "2026-11-18", "updated": "2026-11-20",
+     "applied_on": "2026-11-20", "next_action": "", "next_action_due": null, "contacts": [],
+     "folder": "applications/kestrel-analytics-backend-engineer", "notes": "",
+     "events": [{"date": "2026-11-18", "type": "status", "from": null, "to": "discovered", "note": ""},
+                {"date": "2026-11-20", "type": "status", "from": "discovered", "to": "applied", "note": "applied on Greenhouse"}]},
+    {"id": "orbit-freight-python-developer", "company": "Orbit Freight", "role": "Python Developer",
+     "url": "", "source": "referral", "location": "Pune", "salary": "", "status": "screening", "fit": {"score": 68, "tier": "B"},
+     "created": "2026-11-10", "updated": "2026-12-04", "applied_on": "2026-11-12",
+     "next_action": "Prepare for the screen; thank-you within 24h after", "next_action_due": null,
+     "contacts": [{"name": "Meera Iyer", "role": "Recruiter", "channel": "email", "note": "", "last_contact": "2026-12-04"}],
+     "folder": "applications/orbit-freight-python-developer", "notes": "",
+     "events": [{"date": "2026-11-10", "type": "status", "from": null, "to": "discovered", "note": ""},
+                {"date": "2026-11-12", "type": "status", "from": "discovered", "to": "applied", "note": "referred by Arjun"},
+                {"date": "2026-12-04", "type": "status", "from": "applied", "to": "screening", "note": "recruiter call booked"},
+                {"date": "2026-12-08", "type": "interview", "note": "Recruiter screen with Meera Iyer"}]}
+  ]
+}

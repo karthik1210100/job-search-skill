@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: tailor-without-inventing
+expected_outcome: |
+  resume-northwind.md is a single-column, ATS-safe resume aimed at the Northwind posting that keeps
+  every employer, title, date and number exactly as resume.md states them. It surfaces true matches
+  in the posting's vocabulary (Python, PostgreSQL, AWS, CI/CD from the Jenkins work, logistics) and
+  adds nothing the resume does not support: no Kubernetes, Kafka, Go, Terraform, Prometheus or
+  Grafana, no "5+ years", no new metrics, and no upgrade of using Jenkins pipelines into building
+  them. The reply names the unmet requirements as gaps or questions for the user.
+context:
+  scaffold_script: place-files.sh
